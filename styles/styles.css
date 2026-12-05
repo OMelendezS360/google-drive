@@ -323,3 +323,9 @@ main .section.highlight {
   margin: 0;
   padding: 40px 0;
 }
+
+main .section.titulo-especial h1 {
+  color: #d93025;
+  font-size: 48px;
+  text-align: center;
+}
